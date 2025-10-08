@@ -1,0 +1,93 @@
+/* Загальні стилі */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Figtree', sans-serif; /* Applying Figtree font */
+  background-color: hsl(0, 0%, 100%); /* White background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Стилі картки */
+.card {
+  background-color: hsl(0, 0%, 100%); /* White card background */
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  max-width: 350px;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card__image {
+  width: 100%;
+  display: block;
+  height: auto;
+}
+
+.card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+}
+
+.card__category {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: hsl(40, 98%, 82%); /* Yellow */
+  background-color: hsl(0, 0%, 100%); /* White */
+  padding: 4px 8px;
+  border-radius: 4px;
+  width: fit-content;
+}
+
+.card__date {
+  font-size: 0.75rem;
+  color: hsl(0, 0%, 42%); /* Gray 500 */
+}
+
+.card__title {
+  font-size: 1.2rem;
+  font-weight: 800; /* Using bold weight for the title */
+  color: hsl(0, 0%, 7%); /* Gray 950 */
+}
+
+.card__text {
+  font-size: 1rem; /* Body font size */
+  color: hsl(0, 0%, 42%); /* Gray 500 */
+  line-height: 1.5;
+}
+
+.card__author {
+  display: flex;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.card__author-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.card__author-name {
+  font-size: 0.9rem;
+  color: hsl(0, 0%, 7%); /* Gray 950 */
+}
